@@ -13,7 +13,7 @@ This project focuses on predicting customer churn using machine learning techniq
 - Exploratory Data Analysis (EDA)
 - Feature Engineering
 - Handling Class Imbalance using SMOTE
-- Model Training (Logistic Regression, Random Forest, XGBoost)
+- Model Training (Logistic Regression, XGBoost)
 - Model Evaluation using ROC-AUC, Precision, Recall, and F1-Score
 
 ## Results
